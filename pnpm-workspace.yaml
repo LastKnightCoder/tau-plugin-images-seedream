@@ -1,6 +1,9 @@
 allowBuilds:
   esbuild: true
+  "@google/genai": false
+  protobufjs: false
 
 minimumReleaseAgeExclude:
+  - "@xiongtao.xt/tau-plugins@0.73.0"
   - "@xiongtao.xt/tau-plugins@0.63.0"
   - "@xiongtao.xt/tau-plugins@0.48.0"
